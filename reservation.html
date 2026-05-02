@@ -24,13 +24,14 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 0 50px;
-      height: 100px; 
+      padding: 10px 5%;
+      min-height: 80px; 
       width: 100%;
       position: sticky;
       top: 0;
       z-index: 1000;
       box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+      flex-wrap: wrap;
     }
 
     .brand {
@@ -42,21 +43,27 @@
     }
 
     .logo-img {
-      height: 100px; 
+      height: 60px; 
       width: auto;
     }
 
     .brand h1 {
-      font-size: 26px;
+      font-size: 22px;
       letter-spacing: 1px;
-      line-height: 1.2;
+      line-height: 1.1;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
     }
 
     nav a {
       color: white;
-      margin: 0 12px;
+      margin: 5px 12px;
       text-decoration: none;
-      font-size: 25px;
+      font-size: 20px;
       font-weight: 500;
       transition: 0.3s;
     }
@@ -73,8 +80,8 @@
     }
 
     .hero h1 { 
-      font-size: 45px; 
-      letter-spacing: 4px; 
+      font-size: 35px; 
+      letter-spacing: 2px; 
       text-transform: uppercase; 
     }
 
@@ -95,7 +102,7 @@
       overflow: hidden;
     }
 
-    .form-side { padding: 60px; }
+    .form-side { padding: 40px; }
 
     .form-group { margin-bottom: 20px; }
 
@@ -141,19 +148,14 @@
       transition: 0.3s;
     }
 
-    .btn-submit:active {
-      transform: scale(0.96);
-    }
-
-    .btn-submit:hover { 
-      background: #b38630; 
-    }
+    .btn-submit:active { transform: scale(0.96); }
+    .btn-submit:hover { background: #b38630; }
 
     .image-side { 
-      background-image: url(photo.jpeg);
+      background-image: url('photo.jpeg');
       background-size: cover;
       background-position: center;
-      min-height: 500px;
+      min-height: 400px;
     }
     
     footer {
@@ -165,11 +167,23 @@
     }
     
     @media (max-width: 900px) { 
+      header {
+        justify-content: center;
+        padding: 15px;
+      }
+      .brand {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 15px;
+      }
+      nav a {
+        font-size: 16px;
+        margin: 5px 8px;
+      }
       .reservation-container { grid-template-columns: 1fr; margin: 20px; }
       .image-side { display: none; }
-      .form-side { padding: 40px 20px; }
-      header { padding: 0 20px; }
-      nav a { font-size: 18px; margin: 0 5px; }
+      .form-side { padding: 30px 20px; }
+      .hero h1 { font-size: 26px; }
     }
   </style>
 </head>
@@ -228,9 +242,7 @@
         <label>Message spécial</label>
         <textarea id="resMsg" rows="3" placeholder="Allergies, anniversaire..."></textarea>
       </div>
-      
       <div id="statusMessage"></div>
-      
       <button type="submit" class="btn-submit" id="submitBtn">Confirmer ma Demande</button>
     </form>
   </div>
@@ -247,14 +259,12 @@
     let name = document.getElementById('resName').value;
     let statusDiv = document.getElementById('statusMessage');
     let btn = document.getElementById('submitBtn');
-
     btn.innerText = "Traitement...";
     btn.style.opacity = "0.7";
     btn.disabled = true;
-
     setTimeout(function() {
       statusDiv.style.color = "#4BB543";
-      statusDiv.innerText = "Merci " + name + ", votre demande de réservation a été envoyée !";
+      statusDiv.innerText = "Merci " + name + ", votre demande a été envoyée !";
       btn.innerText = "Confirmer ma Demande";
       btn.style.opacity = "1";
       btn.disabled = false;
@@ -266,7 +276,7 @@
     let header = document.querySelector('header');
     if (window.scrollY > 50) {
       header.style.background = '#142a1a'; 
-      header.style.transition = '0.5s';
+      header.style.transition = '0.4s';
     } else {
       header.style.background = '#1D3D25';
     }

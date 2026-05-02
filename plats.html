@@ -24,13 +24,14 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 0 50px;
-      height: 100px; 
+      padding: 10px 5%;
+      min-height: 80px; 
       width: 100%;
       position: sticky;
       top: 0;
       z-index: 1000;
       box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+      flex-wrap: wrap;
     }
 
     .brand {
@@ -42,21 +43,28 @@
     }
 
     .logo-img {
-      height: 100px; 
+      height: 60px; 
       width: auto;
     }
 
     .brand h1 {
-      font-size: 26px;
+      font-size: 22px;
       letter-spacing: 1px;
-      line-height: 1.2;
+      line-height: 1.1;
+      color: white;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
     }
 
     nav a {
       color: white;
-      margin: 0 12px;
+      margin: 5px 12px;
       text-decoration: none;
-      font-size: 25px;
+      font-size: 20px;
       font-weight: 500;
       transition: 0.3s;
     }
@@ -68,7 +76,7 @@
     .title {
       text-align: center;
       margin: 40px 0;
-      font-size: 45px;
+      font-size: 35px;
       color: #1D3D25;
       text-transform: uppercase;
       letter-spacing: 2px;
@@ -80,17 +88,18 @@
       padding: 20px;
       max-width: 1200px;
       margin: 0 auto;
+      gap: 30px;
     }
 
     .plats-box {
-      width: 45%;
+      width: 48%;
       text-align: center;
     }
 
     .plats-box h3 {
-      font-size: 30px;
+      font-size: 28px;
       color: #95660e;
-      margin-bottom: 20px;
+      margin-bottom: 25px;
       border-bottom: 2px solid #F9A602;
       display: inline-block;
       padding-bottom: 5px;
@@ -98,7 +107,7 @@
 
     .plat-card {
       background: white;
-      margin: 20px 0;
+      margin-bottom: 30px;
       padding: 15px;
       border-radius: 15px;
       transition: 0.4s;
@@ -119,7 +128,7 @@
 
     .plat-card p {
       margin-top: 15px;
-      font-size: 20px;
+      font-size: 18px;
       color: #1D3D25;
       font-weight: bold;
     }
@@ -134,20 +143,32 @@
     }
 
     @media (max-width: 900px) {
+      header {
+        justify-content: center;
+        padding: 15px;
+      }
+      .brand {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 15px;
+      }
+      nav a {
+        font-size: 16px;
+        margin: 5px 8px;
+      }
+      .title {
+        font-size: 28px;
+      }
       .plats-container {
         flex-direction: column;
         align-items: center;
       }
       .plats-box {
-        width: 90%;
+        width: 100%;
         margin-bottom: 40px;
       }
-      header {
-        padding: 0 20px;
-      }
-      nav a {
-        font-size: 18px;
-        margin: 0 5px;
+      .plat-card img {
+        height: 200px;
       }
     }
   </style>
@@ -204,7 +225,7 @@
     let header = document.querySelector('header');
     if (window.scrollY > 50) {
       header.style.background = '#142a1a'; 
-      header.style.transition = '0.5s';
+      header.style.transition = '0.4s';
     } else {
       header.style.background = '#1D3D25';
     }
