@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar Sahel - Nos Plats</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 100%;
+      font-family: "Andalus", serif;
+      background: #fef8eb;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: #1D3D25; 
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 50px;
+      height: 100px; 
+      width: 100%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: white;
+    }
+
+    .logo-img {
+      height: 100px; 
+      width: auto;
+    }
+
+    .brand h1 {
+      font-size: 26px;
+      letter-spacing: 1px;
+      line-height: 1.2;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 12px;
+      text-decoration: none;
+      font-size: 25px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover, nav a.active {
+      color: #F9A602; 
+    }
+
+    .title {
+      text-align: center;
+      margin: 40px 0;
+      font-size: 45px;
+      color: #1D3D25;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .plats-container {
+      display: flex;
+      justify-content: space-around;
+      padding: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .plats-box {
+      width: 45%;
+      text-align: center;
+    }
+
+    .plats-box h3 {
+      font-size: 30px;
+      color: #95660e;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #F9A602;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .plat-card {
+      background: white;
+      margin: 20px 0;
+      padding: 15px;
+      border-radius: 15px;
+      transition: 0.4s;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    .plat-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .plat-card img {
+      width: 100%;
+      height: 250px;
+      border-radius: 10px;
+      object-fit: cover; 
+    }
+
+    .plat-card p {
+      margin-top: 15px;
+      font-size: 20px;
+      color: #1D3D25;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #1D3D25;
+      text-align: center;
+      padding: 40px;
+      color: white;
+      font-size: 12px;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 900px) {
+      .plats-container {
+        flex-direction: column;
+        align-items: center;
+      }
+      .plats-box {
+        width: 90%;
+        margin-bottom: 40px;
+      }
+      header {
+        padding: 0 20px;
+      }
+      nav a {
+        font-size: 18px;
+        margin: 0 5px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="brand">
+    <img src="logo1.png" alt="Logo" class="logo-img">
+    <h1>Dar<br>Sahel</h1>
+  </a>
+  
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="menu.html">Menu</a>
+    <a href="plats.html" class="active">Plats</a>
+    <a href="reservation.html">Réservation</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="plats">
+  <h2 class="title">NOS PLATS</h2>
+
+  <div class="plats-container">
+    <div class="plats-box">
+      <h3>Saveurs du Maroc</h3>
+      <div class="plat-card"><img src="maroc1.jpeg"><p>Couscous aux septs Légumes - 90DH</p></div>
+      <div class="plat-card"><img src="maroc2.jpeg"><p>Tajine Traditionnel - 80DH</p></div>
+      <div class="plat-card"><img src="maroc3.jpeg"><p>Pastilla Royale - 100DH</p></div>
+      <div class="plat-card"><img src="maroc4.jpeg"><p>Harrira Traditionnelle - 40DH</p></div>
+      <div class="plat-card"><img src="maroc5.jpeg"><p>Rfissa au Poulet - 100DH</p></div>
+      <div class="plat-card"><img src="maroc6.jpeg"><p>Tanjia Marrakchia - 65DH</p></div>
+    </div>
+
+    <div class="plats-box">
+      <h3>Saveurs du Tchad</h3>
+      <div class="plat-card"><img src="tchad1.jpeg"><p>La Boule avec sauce Gombo - 90DH</p></div>
+      <div class="plat-card"><img src="tchad2.jpeg"><p>Tchep Tchadien - 140DH</p></div>
+      <div class="plat-card"><img src="tchad3.jpeg"><p>Grillades de l'Aïr - 120DH</p></div>
+      <div class="plat-card"><img src="tchad4.jpeg"><p>Canda - 80DH</p></div>
+      <div class="plat-card"><img src="tchad5.jpeg"><p>Kissar sauce Rouge - 70DH</p></div>
+      <div class="plat-card"><img src="tchad6.jpeg"><p>Maffé au Boeuf - 60DH</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Dar Sahel - L'Âme du Sahara, le Goût du Partage</p>
+</footer>
+
+<script> 
+  window.addEventListener('scroll', function() {
+    let header = document.querySelector('header');
+    if (window.scrollY > 50) {
+      header.style.background = '#142a1a'; 
+      header.style.transition = '0.5s';
+    } else {
+      header.style.background = '#1D3D25';
+    }
+  });
+</script>
+
+</body>
+</html>
